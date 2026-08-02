@@ -100,7 +100,10 @@ a:hover { text-decoration: underline; }
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 60px;
+  min-height: 60px;
+  flex-wrap: wrap;
+  padding-top: 10px;
+  padding-bottom: 10px;
 }
 .nav-brand {
   font-family: var(--font-display);
@@ -142,12 +145,12 @@ a:hover { text-decoration: underline; }
   cursor: pointer;
 }
 
-@media (max-width: 720px) {
+@media (max-width: 940px) {
   .nav-toggle { display: block; }
   .nav-links {
     display: none;
     position: absolute;
-    top: 60px;
+    top: 100%;
     left: 0;
     right: 0;
     background: var(--navy);
